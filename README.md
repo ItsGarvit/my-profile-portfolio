@@ -1,4 +1,4 @@
-Personal Portfolio Website
+#Personal Portfolio Website
 This is a clean, modern, and responsive personal portfolio website built from scratch using only HTML, CSS, and vanilla JavaScript. It showcases my projects, skills, and achievements while providing a great user experience.
 
 This project was built as part of an assignment to demonstrate front-end web development fundamentals.
