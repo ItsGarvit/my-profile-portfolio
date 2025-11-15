@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="My Student Portfolio">
+    <title>My Portfolio | Web Developer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+  <!-- navigation -->
+
+      <nav id="navbar" class="navbar">
+        <div class="nav-content">
+
+          <a href="#home" class="logo">Portfolio</a>
+
+          <ul class="nav-links" id="navLinks">
+                <li><a href="#home" class="link">Home</a></li>
+                <li><a href="#about" class="link">About</a></li>
+                <li><a href="#skills" class="link">Skills</a></li>
+                <li><a href="#projects" class="link">Projects</a></li>
+                <li><a href="#achievements" class="link">Achievements</a></li>
+                <li><a href="#contact" class="link">Contact</a></li>
+            </ul>
+
+            <button id="themeToggle" class="theme-btn" aria-label="Toggle theme">
+                <span class="icon-sun">☀️</span>
+                <span class="icon-moon">🌙</span>
+            </button>
+            
+            <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- hero - home  -->
+
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <div class="hero-left">
+                <h1 class="hero-heading">
+                    <span>Front-end Web</span>
+                    <span>Developer</span>
+                </h1>
+                <p class="hero-subheading">Creating responsive websites that users love</p>
+                <p class="hero-text">I'm a student learning to build modern web experiences with clean code and thoughtful design.</p>
+                <div class="hero-buttons">
+                    <a href="#projects" class="btn btn-main">View My Work</a>
+                    <a href="#contact" class="btn btn-alt">Get In Touch</a>
+                </div>
+            </div>
+            <div class="hero-right">
+                <div class="hero-card">
+                    <span class="card-icon">💻</span>
+                </div>
+                <div class="hero-card">
+                    <span class="card-icon">🎨</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- about  -->
+
+    <section id="about" class="section about-section">
+        <div class="container">
+            <h2 class="heading">About Me</h2>
+            <div class="about-content">
+                <div class="about-text-content">
+                    <p class="about-text">I'm a passionate web developer and designer from India, currently pursuing my degree in Computer Science.</p>
+                    <div class="stats">
+                        <div class="stat">
+                            <h3>2</h3>
+                            <p>Projects</p>
+                        </div>
+                        <div class="stat">
+                            <h3>1+</h3>
+                            <p>Year Learning</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="code-box">
+                    <div class="code-header">
+                        <div class="code-buttons">
+                            <span class="code-btn red"></span>
+                            <span class="code-btn yellow"></span>
+                            <span class="code-btn green"></span>
+                        </div>
+                        <span class="code-title">student.js</span>
+                    </div>
+                    <div class="code-body">
+<pre><code><span class="code-key">const</span> <span class="code-var">student</span> = {
+  <span class="code-prop">name</span>: <span class="code-str">"Garvit Bankoti"</span>,
+  <span class="code-prop">major</span>: <span class="code-str">"Computer Science"</span>,
+  <span class="code-prop">skills</span>: [<span class="code-str">"HTML"</span>, <span class="code-str">"CSS"</span>, <span class="code-str">"JS"</span>],
+  <span class="code-prop">learning</span>: <span class="code-bool">true</span>
+};</code></pre>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- skills -->
+
+    <section id="skills" class="section skills-section">
+        <div class="container">
+            <h2 class="heading">My Skills</h2>
+            <div class="skills-grid">
+                <div class="skill-box">
+                    <div class="skill-header">
+                        <span class="skill-icon">🎨</span>
+                        <h3>Frontend</h3>
+                    </div>
+                    <div class="tags">
+                        <span class="tag">HTML5</span>
+                        <span class="tag">CSS3</span>
+                        <span class="tag">JavaScript</span>
+                        <span class="tag">Responsive</span>
+                    </div>
+                </div>
+                <div class="skill-box">
+                    <div class="skill-header">
+                        <span class="skill-icon">⚙️</span>
+                        <h3>Backend (Learning)</h3>
+                    </div>
+                    <div class="tags">
+                        <span class="tag">Node.js</span>
+                        <span class="tag">SQL</span>
+                        <span class="tag">REST API</span>
+                    </div>
+                </div>
+                <div class="skill-box">
+                    <div class="skill-header">
+                        <span class="skill-icon">🛠️</span>
+                        <h3>Tools</h3>
+                    </div>
+                    <div class="tags">
+                        <span class="tag">Git</span>
+                        <span class="tag">VS Code</span>
+                        <span class="tag">Figma</span>
+                        <span class="tag">DevTools</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- projects  -->
+
+    <section id="projects" class="section projects-section">
+        <div class="container">
+            <h2 class="heading">Featured Projects</h2>
+            <div class="projects-grid">
+                <div class="project">
+                    <div class="project-img">
+                        <span>Blinkit Clone</span>
+                    </div>
+                    <div class="project-info">
+                        <h3>Blinkit Clone</h3>
+                        <p>A front-end template for a modern shopping site. Features a product catalog and cart page.</p>
+                        <div class="tags">
+                            <span class="tag">HTML</span>
+                            <span class="tag">CSS</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://loquacious-torrone-d55201.netlify.app" class="project-btn" target="_blank">Live Demo</a>
+                            <a href="https://github.com/ItsGarvit/ItsGarvit-blinkit-frontend-clone" class="project-btn" target="_blank">GitHub</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="project">
+                    <div class="project-img">
+                        <span>Spotify Clone</span>
+                    </div>
+                    <div class="project-info">
+                        <h3>Spotify Clone</h3>
+                        <p>A simple clone of spotify allowing to play some music.</p>
+                        <div class="tags">
+                            <span class="tag">JavaScript</span>
+                            <span class="tag">HTML</span>
+                            <span class="tag">CSS</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://spotify-clone-ai-garvit.netlify.app" class="project-btn" target="_blank">Live Demo</a>
+                            <a href="https://github.com/ItsGarvit/spotify-clone-ai/tree/main" class="project-btn" target="_blank">GitHub</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="project">
+                    <div class="project-img">
+                        <span>Comming Soon</span>
+                    </div>
+                    <div class="project-info">
+                        <h3>Comming Soon</h3>
+                        <p>More Projects are on the way.</p>
+                        <div class="tags">
+                            <span class="tag">JavaScript</span>
+                            <span class="tag">HTML</span>
+                            <span class="tag">CSS</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#" class="project-btn" target="_blank">Live Demo</a>
+                            <a href="#" class="project-btn" target="_blank">GitHub</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- achievements  -->
+
+    <section id="achievements" class="section achievements-section">
+        <div class="container">
+            <h2 class="heading">Achievements</h2>
+            <div class="achievements-grid">
+
+                <div class="achievement-box">
+                    <span class="achievement-icon">🏆</span>
+                    <h3>Selected at CSI</h3>
+                    <p>Got selected in the technical team of CSI AITR student chapter.</p>
+                </div>
+
+                <div class="achievement-box">
+                    <span class="achievement-icon">📜</span>
+                    <h3>Certified Developer</h3>
+                    <p>Completed the 'responsive web design' certification.</p>
+                </div>
+                
+                <div class="achievement-box">
+                    <span class="achievement-icon">⭐</span>
+                    <h3>More Incomming</h3>
+                    <p>Other achievements are on the run</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- contact  -->
+
+    <section id="contact" class="section contact-section">
+        <div class="container">
+            <div class="contact-content">
+                <div class="contact-text">
+                    <h2>Let's Connect</h2>
+                    <p>Have a project in mind or just want to chat? Feel free to reach out!</p>
+                    <div class="contact-methods">
+                        <div class="contact-method">
+                            <span>✉️</span>
+                            <div>
+                                <h4>Email</h4>
+                                <a href="mailto:garvitbankoti@gmail.com">garvitbankoti@gmail.com</a>
+                            </div>
+                        </div>
+                        <div class="contact-method">
+                            <span>📍</span>
+                            <div>
+                                <h4>Location</h4>
+                                <p>Indore, India</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-form-box">
+                    <form id="contactForm" class="form">
+                        <div class="form-row">
+                            <input type="text" id="name" name="name" placeholder="Your Name">
+                            <div class="error-message" id="nameError"></div>
+                        </div>
+                        <div class="form-row">
+                            <input type="email" id="email" name="email" placeholder="Your Email">
+                            <div class="error-message" id="emailError"></div>
+                        </div>
+                        <div class="form-row">
+                            <input type="text" id="subject" name="subject" placeholder="Subject">
+                            <div class="error-message" id="subjectError"></div>
+                        </div>
+                        <div class="form-row">
+                            <textarea id="message" name="message" rows="5" placeholder="Your Message"></textarea>
+                            <div class="error-message" id="messageError"></div>
+                        </div>
+                        <button type="submit" class="btn btn-main btn-submit">
+                            Send Message
+                        </button>
+                        <div id="formStatus"></div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- footer  -->
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-col">
+                    <h3 class="footer-brand">My Portfolio</h3>
+                    <p>Building web experiences, one line of code at a time.</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <ul class="footer-quick-links">
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#projects">Projects</a></li>
+                        <li><a href="#achievements">Achievements</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Connect</h4>
+                    <div class="footer-social">
+                        <a href="#" class="social-icon" target="_blank" aria-label="GitHub">G</a>
+                        <a href="#" class="social-icon" target="_blank" aria-label="LinkedIn">L</a>
+                        <a href="#" class="social-icon" target="_blank" aria-label="Twitter">T</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Garvit Bankoti. Made with ❤️ and code</p>
+            </div>
+        </div>
+    </footer>
+
+    <button id="backToTop" class="top-btn" aria-label="Back to top">
+        ^
+    </button>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
